@@ -1,3 +1,11 @@
+## 6.5.3 (December 2026)
+
+- 38 lines re-recorded so each character keeps the same voice everywhere, including "Sea Wolf" MacKinley, Neeru Fireblade and Grull Hawkwind.
+
+Please update SpeakStone Forever and all its voice packs together.
+
+Unofficial; not affiliated with Blizzard Entertainment. The voices are similar to the in-game characters.
+
 ## 6.5.2 (December 2026)
 
 - Kum'isha the Collector has a new voice (6 lines).
