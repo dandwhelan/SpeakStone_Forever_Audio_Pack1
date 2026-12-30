@@ -1,3 +1,11 @@
+## 7.0.1 (December 2026)
+
+- No new lines in this pack. It keeps one version number with the add-on and the other packs.
+
+Please update SpeakStone Forever and all its voice packs together.
+
+Unofficial; not affiliated with Blizzard Entertainment. The voices are similar to the in-game characters.
+
 ## 7.0.0 (December 2026)
 
 - 12 lines re-recorded.
